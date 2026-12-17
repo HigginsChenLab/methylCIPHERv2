@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" width="1600" height="980" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1222"/><stop offset="1" stop-color="#070b16"/></linearGradient>
+<linearGradient id="hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3b3a"/><stop offset="1" stop-color="#0c1a26"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.35"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="980" rx="24" fill="url(#bg)"/>
+<circle cx="800" cy="368" r="420" fill="url(#glow)"/>
+<text x="40" y="86" font-size="52" font-weight="800" fill="#e8ecf4" letter-spacing="-1">methylCIPHER<tspan fill="#2dd4bf">v2</tspan></text>
+<text x="40.0" y="126.0" font-size="22" font-weight="400" fill="#8a93a8" text-anchor="start">Trustworthy clock calculation: the right clock, audited data, results that make sense, all on the record</text>
+<text x="1560.0" y="74.0" font-size="18" font-weight="600" fill="#e8ecf4" text-anchor="end">12 of 25 features available</text>
+<rect x="1300" y="88" width="260" height="8" rx="4" fill="#1c2436"/>
+<rect x="1300" y="88" width="124.8" height="8" rx="4" fill="#2dd4bf"/>
+<rect x="40.0" y="168" width="283.2" height="680" rx="18" fill="#111a2c" stroke="#ffffff" stroke-width="1" stroke-opacity="0.08"/>
+<rect x="58.0" y="166" width="247.2" height="5" rx="2.5" fill="#5b9cff"/>
+<circle cx="78.0" cy="214" r="16" fill="none" stroke="#5b9cff" stroke-width="2"/>
+<text x="78.0" y="220.0" font-size="17" font-weight="700" fill="#5b9cff" text-anchor="middle">1</text>
+<text x="104.0" y="220.0" font-size="16" font-weight="700" fill="#5b9cff" text-anchor="start" letter-spacing="3">CHOOSE</text>
+<path d="M332.2 495 l9 13 l-9 13" fill="none" stroke="#5d667c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66.0" y="274.0" font-size="27" font-weight="700" fill="#e8ecf4" text-anchor="start">Right clock</text>
+<circle cx="72.0" cy="312.0" r="5.5" fill="none" stroke="#5b9cff" stroke-width="2"/>
+<text x="90.0" y="318.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Clock descriptions</text>
+<text x="301.2" y="318.0" font-size="14" font-weight="600" fill="#7d869b" text-anchor="end" font-variant-numeric="tabular-nums">127/135</text>
+<circle cx="72.0" cy="346.0" r="5.5" fill="none" stroke="#5b9cff" stroke-width="2"/>
+<text x="90.0" y="352.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Training outcome</text>
+<circle cx="72.0" cy="380.0" r="5.5" fill="none" stroke="#5b9cff" stroke-width="2"/>
+<text x="90.0" y="386.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Training cohort</text>
+<text x="301.2" y="386.0" font-size="14" font-weight="600" fill="#7d869b" text-anchor="end" font-variant-numeric="tabular-nums">119/135</text>
+<circle cx="72.0" cy="414.0" r="5.5" fill="none" stroke="#5b9cff" stroke-width="2"/>
+<text x="90.0" y="420.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Age range</text>
+<text x="301.2" y="420.0" font-size="14" font-weight="600" fill="#7d869b" text-anchor="end" font-variant-numeric="tabular-nums">108/135</text>
+<circle cx="72.0" cy="448.0" r="5.5" fill="none" stroke="#5b9cff" stroke-width="2"/>
+<text x="90.0" y="454.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Sex distribution</text>
+<text x="301.2" y="454.0" font-size="14" font-weight="600" fill="#7d869b" text-anchor="end" font-variant-numeric="tabular-nums">66/135</text>
+<circle cx="72.0" cy="482.0" r="5.5" fill="none" stroke="#5b9cff" stroke-width="2"/>
+<text x="90.0" y="488.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Ancestry</text>
+<text x="301.2" y="488.0" font-size="14" font-weight="600" fill="#7d869b" text-anchor="end" font-variant-numeric="tabular-nums">50/135</text>
+<circle cx="72.0" cy="516.0" r="5.5" fill="none" stroke="#5b9cff" stroke-width="2"/>
+<text x="90.0" y="522.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Health status</text>
+<text x="301.2" y="522.0" font-size="14" font-weight="600" fill="#7d869b" text-anchor="end" font-variant-numeric="tabular-nums">115/135</text>
+<circle cx="72.0" cy="550.0" r="5.5" fill="none" stroke="#5b9cff" stroke-width="2"/>
+<text x="90.0" y="556.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Tissue</text>
+<text x="301.2" y="556.0" font-size="14" font-weight="600" fill="#7d869b" text-anchor="end" font-variant-numeric="tabular-nums">119/135</text>
+<circle cx="72.0" cy="584.0" r="5.5" fill="none" stroke="#5b9cff" stroke-width="2"/>
+<text x="90.0" y="590.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Array type</text>
+<text x="301.2" y="590.0" font-size="14" font-weight="600" fill="#7d869b" text-anchor="end" font-variant-numeric="tabular-nums">115/135</text>
+<rect x="58.0" y="784.0" width="247.2" height="42" rx="21" fill="#5b9cff" fill-opacity="0.10" stroke="#5b9cff" stroke-opacity="0.55"/>
+<text x="181.6" y="811.0" font-size="16" font-weight="700" fill="#e8ecf4" text-anchor="middle">0 of 9 ready</text>
+<rect x="349.2" y="168" width="283.2" height="680" rx="18" fill="#111a2c" stroke="#ffffff" stroke-width="1" stroke-opacity="0.08"/>
+<rect x="367.2" y="166" width="247.2" height="5" rx="2.5" fill="#a78bfa"/>
+<circle cx="387.2" cy="214" r="16" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<text x="387.2" y="220.0" font-size="17" font-weight="700" fill="#a78bfa" text-anchor="middle">2</text>
+<text x="413.2" y="220.0" font-size="16" font-weight="700" fill="#a78bfa" text-anchor="start" letter-spacing="3">AUDIT DATA</text>
+<path d="M641.4 495 l9 13 l-9 13" fill="none" stroke="#5d667c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="375.2" y="274.0" font-size="27" font-weight="700" fill="#e8ecf4" text-anchor="start">Quality control</text>
+<circle cx="381.2" cy="312.0" r="6.5" fill="#a78bfa"/>
+<text x="399.2" y="318.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Drop clocks with too few</text>
+<text x="399.2" y="340.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">CpGs</text>
+<circle cx="381.2" cy="368.0" r="6.5" fill="#a78bfa"/>
+<text x="399.2" y="374.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Drop samples with too few</text>
+<text x="399.2" y="396.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">CpGs</text>
+<circle cx="381.2" cy="424.0" r="6.5" fill="#a78bfa"/>
+<text x="399.2" y="430.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Coverage per clock and per</text>
+<text x="399.2" y="452.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">sample</text>
+<circle cx="381.2" cy="480.0" r="6.5" fill="#a78bfa"/>
+<text x="399.2" y="486.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Beta range, missingness,</text>
+<text x="399.2" y="508.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">array identity</text>
+<circle cx="381.2" cy="536.0" r="6.5" fill="#a78bfa"/>
+<text x="399.2" y="542.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Phenotype outliers and</text>
+<text x="399.2" y="564.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">impossible values</text>
+<circle cx="381.2" cy="592.0" r="6.5" fill="#a78bfa"/>
+<text x="399.2" y="598.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Sex predicted from DNAm</text>
+<rect x="367.2" y="784.0" width="247.2" height="42" rx="21" fill="#a78bfa" fill-opacity="0.10" stroke="#a78bfa" stroke-opacity="0.55"/>
+<rect x="367.2" y="784.0" width="247.2" height="42" rx="21" fill="#a78bfa" fill-opacity="0.22"/>
+<text x="490.8" y="811.0" font-size="16" font-weight="700" fill="#e8ecf4" text-anchor="middle">6 of 6 ready</text>
+<path d="M389.2 805.0 l6 6 l11 -12" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="658.4" y="168" width="283.2" height="680" rx="18" fill="url(#hero)" stroke="#2dd4bf" stroke-width="2.5" stroke-opacity="1"/>
+<rect x="676.4" y="166" width="247.2" height="5" rx="2.5" fill="#2dd4bf"/>
+<circle cx="696.4" cy="214" r="16" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<text x="696.4" y="220.0" font-size="17" font-weight="700" fill="#2dd4bf" text-anchor="middle">3</text>
+<text x="722.4" y="220.0" font-size="16" font-weight="700" fill="#2dd4bf" text-anchor="start" letter-spacing="3">SCORE</text>
+<path d="M950.6 495 l9 13 l-9 13" fill="none" stroke="#5d667c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800.0" y="354.0" font-size="96" font-weight="800" fill="#f4fffd" text-anchor="middle" letter-spacing="-4">135</text>
+<text x="800.0" y="392.0" font-size="26" font-weight="700" fill="#2dd4bf" text-anchor="middle">epigenetic clocks</text>
+<text x="800.0" y="422.0" font-size="19" font-weight="400" fill="#8a93a8" text-anchor="middle"><tspan fill="#e8ecf4" font-weight="700">49</tspan> clock groups</text>
+<rect x="676.4" y="446.0" width="126.1" height="26" rx="13" fill="none" stroke="#7fb2ff" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+<text x="739.5" y="463.5" font-size="12" font-weight="500" fill="#6b7488" text-anchor="middle">Chronological age</text>
+<rect x="807.5" y="446.0" width="88.0" height="26" rx="13" fill="#ff8a7a" fill-opacity="0.18" stroke="#ff8a7a" stroke-opacity="0.7"/>
+<text x="851.5" y="463.5" font-size="12" font-weight="700" fill="#ff8a7a" text-anchor="middle">Mortality 2</text>
+<rect x="676.4" y="479.0" width="100.7" height="26" rx="13" fill="none" stroke="#ffb86b" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+<text x="726.7" y="496.5" font-size="12" font-weight="500" fill="#6b7488" text-anchor="middle">Pace of aging</text>
+<rect x="782.1" y="479.0" width="132.5" height="26" rx="13" fill="none" stroke="#e7ecf5" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+<text x="848.3" y="496.5" font-size="12" font-weight="500" fill="#6b7488" text-anchor="middle">Clinical phenotype</text>
+<rect x="676.4" y="512.0" width="126.1" height="26" rx="13" fill="#6fe0b3" fill-opacity="0.18" stroke="#6fe0b3" stroke-opacity="0.7"/>
+<text x="739.5" y="529.5" font-size="12" font-weight="700" fill="#6fe0b3" text-anchor="middle">Gestational age 4</text>
+<rect x="676.4" y="545.0" width="138.8" height="26" rx="13" fill="#b9a6ff" fill-opacity="0.18" stroke="#b9a6ff" stroke-opacity="0.7"/>
+<text x="745.8" y="562.5" font-size="12" font-weight="700" fill="#b9a6ff" text-anchor="middle">Mitotic divisions 4</text>
+<rect x="676.4" y="578.0" width="132.5" height="26" rx="13" fill="none" stroke="#d6a76c" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+<text x="742.6" y="595.5" font-size="12" font-weight="500" fill="#6b7488" text-anchor="middle">Composite bio. age</text>
+<rect x="676.4" y="611.0" width="113.4" height="26" rx="13" fill="none" stroke="#ff8fc4" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+<text x="733.1" y="628.5" font-size="12" font-weight="500" fill="#6b7488" text-anchor="middle">Telomere length</text>
+<rect x="794.8" y="611.0" width="62.5" height="26" rx="13" fill="none" stroke="#ffd166" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+<text x="826.1" y="628.5" font-size="12" font-weight="500" fill="#6b7488" text-anchor="middle">Frailty</text>
+<rect x="676.4" y="644.0" width="81.6" height="26" rx="13" fill="none" stroke="#9fb4ff" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+<text x="717.2" y="661.5" font-size="12" font-weight="500" fill="#6b7488" text-anchor="middle">Senescence</text>
+<rect x="763.0" y="644.0" width="132.5" height="26" rx="13" fill="none" stroke="#9be38f" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+<text x="829.2" y="661.5" font-size="12" font-weight="500" fill="#6b7488" text-anchor="middle">Intrinsic capacity</text>
+<line x1="698.4" x2="901.6" y1="684.0" y2="684.0" stroke="#2dd4bf" stroke-opacity="0.35"/>
+<text x="800.0" y="708.0" font-size="14" font-weight="700" fill="#fbbf24" text-anchor="middle" letter-spacing="1.5">CHECKED AGAINST REFERENCES</text>
+<text x="800.0" y="730.0" font-size="14" font-weight="400" fill="#e8ecf4" text-anchor="middle">to 1e-10 relative, on two cohorts</text>
+<circle cx="690.4" cy="752.0" r="6.5" fill="#2dd4bf"/>
+<text x="708.4" y="758.0" font-size="15" font-weight="400" fill="#e8ecf4" text-anchor="start">83 models vs authors' code</text>
+<circle cx="690.4" cy="782.0" r="6.5" fill="#2dd4bf"/>
+<text x="708.4" y="788.0" font-size="15" font-weight="400" fill="#e8ecf4" text-anchor="start">46 models vs frozen outputs</text>
+<circle cx="690.4" cy="812.0" r="5.5" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<text x="708.4" y="818.0" font-size="15" font-weight="400" fill="#7d869b" text-anchor="start">15 models vs a web calculator</text>
+<rect x="967.6" y="168" width="283.2" height="680" rx="18" fill="#111a2c" stroke="#ffffff" stroke-width="1" stroke-opacity="0.08"/>
+<rect x="985.6" y="166" width="247.2" height="5" rx="2.5" fill="#fb923c"/>
+<circle cx="1005.6" cy="214" r="16" fill="none" stroke="#fb923c" stroke-width="2"/>
+<text x="1005.6" y="220.0" font-size="17" font-weight="700" fill="#fb923c" text-anchor="middle">4</text>
+<text x="1031.6" y="220.0" font-size="16" font-weight="700" fill="#fb923c" text-anchor="start" letter-spacing="3">AUDIT RESULTS</text>
+<path d="M1259.8 495 l9 13 l-9 13" fill="none" stroke="#5d667c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="993.6" y="274.0" font-size="27" font-weight="700" fill="#e8ecf4" text-anchor="start">Make sense?</text>
+<circle cx="999.6" cy="312.0" r="6.5" fill="#fb923c"/>
+<text x="1017.6" y="318.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Age correlation vs a</text>
+<text x="1017.6" y="340.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">meta-analysis of 115 to</text>
+<text x="1017.6" y="362.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">136 datasets</text>
+<circle cx="999.6" cy="390.0" r="5.5" fill="none" stroke="#fb923c" stroke-width="2"/>
+<text x="1017.6" y="396.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Age slope vs expected</text>
+<circle cx="999.6" cy="424.0" r="5.5" fill="none" stroke="#fb923c" stroke-width="2"/>
+<text x="1017.6" y="430.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Sex effect vs expected</text>
+<circle cx="999.6" cy="458.0" r="5.5" fill="none" stroke="#fb923c" stroke-width="2"/>
+<text x="1017.6" y="464.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Reference range for</text>
+<text x="1017.6" y="486.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">every clock</text>
+<text x="1228.8" y="464.0" font-size="14" font-weight="600" fill="#7d869b" text-anchor="end" font-variant-numeric="tabular-nums">66/135</text>
+<circle cx="999.6" cy="514.0" r="6.5" fill="#fb923c"/>
+<text x="1017.6" y="520.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Every NA score explained</text>
+<circle cx="999.6" cy="548.0" r="6.5" fill="#fb923c"/>
+<text x="1017.6" y="554.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Clock age outliers flagged</text>
+<rect x="985.6" y="784.0" width="247.2" height="42" rx="21" fill="#fb923c" fill-opacity="0.10" stroke="#fb923c" stroke-opacity="0.55"/>
+<rect x="985.6" y="784.0" width="123.6" height="42" rx="21" fill="#fb923c" fill-opacity="0.22"/>
+<text x="1109.2" y="811.0" font-size="16" font-weight="700" fill="#e8ecf4" text-anchor="middle">3 of 6 ready</text>
+<rect x="1276.8" y="168" width="283.2" height="680" rx="18" fill="#111a2c" stroke="#ffffff" stroke-width="1" stroke-opacity="0.08"/>
+<rect x="1294.8" y="166" width="247.2" height="5" rx="2.5" fill="#fbbf24"/>
+<circle cx="1314.8" cy="214" r="16" fill="none" stroke="#fbbf24" stroke-width="2"/>
+<text x="1314.8" y="220.0" font-size="17" font-weight="700" fill="#fbbf24" text-anchor="middle">5</text>
+<text x="1340.8" y="220.0" font-size="16" font-weight="700" fill="#fbbf24" text-anchor="start" letter-spacing="3">REPORT</text>
+<text x="1302.8" y="274.0" font-size="27" font-weight="700" fill="#e8ecf4" text-anchor="start">Publication-ready</text>
+<circle cx="1308.8" cy="312.0" r="6.5" fill="#fbbf24"/>
+<text x="1326.8" y="318.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">HTML QC report with plots</text>
+<circle cx="1308.8" cy="346.0" r="6.5" fill="#fbbf24"/>
+<text x="1326.8" y="352.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Citations and BibTeX</text>
+<circle cx="1308.8" cy="380.0" r="6.5" fill="#fbbf24"/>
+<text x="1326.8" y="386.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">Clock table with</text>
+<text x="1326.8" y="408.0" font-size="17" font-weight="400" fill="#e8ecf4" text-anchor="start">descriptions</text>
+<circle cx="1308.8" cy="436.0" r="5.5" fill="none" stroke="#fbbf24" stroke-width="2"/>
+<text x="1326.8" y="442.0" font-size="17" font-weight="400" fill="#7d869b" text-anchor="start">Standardized methods text</text>
+<rect x="1294.8" y="784.0" width="247.2" height="42" rx="21" fill="#fbbf24" fill-opacity="0.10" stroke="#fbbf24" stroke-opacity="0.55"/>
+<rect x="1294.8" y="784.0" width="185.4" height="42" rx="21" fill="#fbbf24" fill-opacity="0.22"/>
+<text x="1418.4" y="811.0" font-size="16" font-weight="700" fill="#e8ecf4" text-anchor="middle">3 of 4 ready</text>
+<circle cx="48" cy="905" r="7" fill="#e8ecf4"/>
+<text x="64.0" y="910.0" font-size="16" font-weight="400" fill="#8a93a8" text-anchor="start">Available in this version</text>
+<circle cx="288" cy="905" r="6" fill="none" stroke="#8a93a8" stroke-width="2"/>
+<text x="304.0" y="910.0" font-size="16" font-weight="400" fill="#8a93a8" text-anchor="start">In development</text>
+<text x="460.0" y="910.0" font-size="16" font-weight="400" fill="#5d667c" text-anchor="start">a/b = clocks that carry the field</text>
+<text x="1560.0" y="910.0" font-size="16" font-weight="400" fill="#5d667c" text-anchor="end">Generated from methylCIPHERv2 0.1.0 on 2026-12-16</text>
+</svg>

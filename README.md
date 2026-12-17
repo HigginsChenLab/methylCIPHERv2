@@ -7,6 +7,8 @@
 
 <!-- badges: end -->
 
+<img src="man/figures/README-workflow.svg" width="100%" alt="The methylCIPHERv2 workflow: choosing a clock, auditing the data, scoring, auditing the results, and reporting. A filled dot is available in this version, and an open dot is in development." />
+
 `{methylCIPHERv2}` is a lightweight epigenetic clocks R package. The
 main function, `calc_clocks()`, has 3 important inputs (see
 `calc_clocks()` docs for more details):
