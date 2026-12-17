@@ -94,7 +94,7 @@ readme_cards <- function(f) {
   n <- f[["n_clocks"]]
   list(
     list(
-      step = "CHOOSE", heading = "Right clock",
+      step = "CHOOSE", heading = "Right clock", tagline = "Fits your cohort",
       items = list(
         count_item("Clock descriptions", f[["filled"]]("description"), n),
         item("Training outcome", f[["has_col"]](PLANNED[["training_outcome"]])),
@@ -108,7 +108,7 @@ readme_cards <- function(f) {
       )
     ),
     list(
-      step = "AUDIT DATA", heading = "Quality control",
+      step = "AUDIT DATA", heading = "Quality control", tagline = "No silent gaps",
       items = list(
         item("Drop clocks with too few CpGs", "min_clocks_coverage" %in% f[["calc_formals"]]),
         item("Drop samples with too few CpGs", "min_samples_coverage" %in% f[["calc_formals"]]),
@@ -118,9 +118,9 @@ readme_cards <- function(f) {
         item("Sex predicted from DNAm", f[["has_fn"]]("predict_sex"))
       )
     ),
-    list(step = "SCORE", heading = NULL, items = list()),
+    list(step = "SCORE", heading = NULL, tagline = "Faithful to original", items = list()),
     list(
-      step = "AUDIT RESULTS", heading = "Make sense?",
+      step = "AUDIT RESULTS", heading = "Make sense?", tagline = "Age trends verified",
       items = list(
         item(sprintf("Age correlation vs a meta-analysis of %d to %d datasets", f[["ref_k"]][[1L]], f[["ref_k"]][[2L]]),
              "obs_age_r" %in% f[["assoc"]]),
@@ -132,7 +132,7 @@ readme_cards <- function(f) {
       )
     ),
     list(
-      step = "REPORT", heading = "Publication-ready",
+      step = "REPORT", heading = "Publication-ready", tagline = "Complete reporting",
       items = list(
         item("HTML QC report with plots", f[["has_fn"]]("qc_report")),
         item("Citations and BibTeX", f[["has_fn"]]("cite_clocks")),
@@ -170,12 +170,12 @@ readme_figure <- function(path = "man/figures/README-workflow.svg") {
   cards <- readme_cards(f)
 
   W <- 1600
-  H <- 980
+  H <- 1000
   x0 <- 40
   gap <- 26
   cw <- (W - 2 * x0 - 4 * gap) / 5
   top <- 168
-  ch <- 680
+  ch <- 700
   ink <- "#e8ecf4"
   muted <- "#8a93a8"
   dim <- "#5d667c"
@@ -230,10 +230,11 @@ readme_figure <- function(path = "man/figures/README-workflow.svg") {
 
     y <- top + 106
     if (hero) {
-      y <- score_card(add, f, cx, cw, top, col, ink, muted, dim)
+      y <- score_card(add, f, cx, cw, top, col, ink, muted, dim, cd[["tagline"]])
     } else {
       add(svg_text(cx + 26, y, esc(cd[["heading"]]), 27, ink, 700))
-      y <- y + 44
+      add(svg_text(cx + 26, y + 28, esc(cd[["tagline"]]), 16, col, 600, extra = " font-style=\"italic\""))
+      y <- y + 70
       for (it in cd[["items"]]) {
         y <- draw_item(add, it, cx, cw, y, col, ink, dim)
       }
@@ -295,12 +296,13 @@ draw_item <- function(add, it, cx, cw, y, col, ink, dim, size = 17, width = 27) 
 }
 
 # the middle card: the clock count, the category chips, and the verification
-score_card <- function(add, f, cx, cw, top, col, ink, muted, dim) {
+score_card <- function(add, f, cx, cw, top, col, ink, muted, dim, tagline) {
   mid <- cx + cw / 2
   add(
     svg_text(mid, top + 186, f[["n_clocks"]], 96, "#f4fffd", 800, "middle", extra = " letter-spacing=\"-4\""),
     svg_text(mid, top + 224, "epigenetic clocks", 26, col, 700, "middle"),
-    svg_text(mid, top + 254, sprintf("<tspan fill=\"%s\" font-weight=\"700\">%d</tspan> clock groups", ink, f[["n_groups"]]), 19, muted, 400, "middle")
+    svg_text(mid, top + 254, sprintf("<tspan fill=\"%s\" font-weight=\"700\">%d</tspan> clock groups", ink, f[["n_groups"]]), 19, muted, 400, "middle"),
+    svg_text(mid, top + 284, esc(tagline), 16, col, 600, "middle", extra = " font-style=\"italic\"")
   )
 
   # chips: every planned category, plus any shipped tag not in the plan
@@ -309,7 +311,7 @@ score_card <- function(add, f, cx, cw, top, col, ink, muted, dim) {
   chips <- c(CATEGORIES, stats::setNames(extra, tools::toTitleCase(gsub("_", " ", extra))))
   pal <- c("#7fb2ff", "#ff8a7a", "#ffb86b", "#e7ecf5", "#6fe0b3", "#b9a6ff", "#d6a76c", "#ff8fc4", "#ffd166", "#9fb4ff", "#9be38f")
   x <- cx + 18
-  y <- top + 278
+  y <- top + 302
   rowh <- 26
   for (k in seq_along(chips)) {
     live <- chips[[k]] %in% names(tags)
